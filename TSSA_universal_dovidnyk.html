@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102c39"><title>ТССА — універсальний довідник</title>
+<style>
+:root{color-scheme:light;--ink:#142e38;--mut:#526975;--bg:#f0f4f5;--card:#fff;--line:#dbe5e8;--accent:#146956;--light:#e5f4ed;--warn:#9b401b}*{box-sizing:border-box}html{scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}header{background:#102c39;color:#fff;padding:28px max(18px,env(safe-area-inset-left)) 24px}header div,main,.navin{max-width:840px;margin:auto}h1{font-size:clamp(25px,5vw,36px);line-height:1.15;margin:0 0 8px;letter-spacing:-.7px}header p{margin:0;color:#b6d4d5}.eyebrow{color:#70d5b6;font-size:13px;font-weight:700;letter-spacing:.08em;margin-bottom:9px}main{padding:16px 12px 48px}section,.panel{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;margin-bottom:14px;box-shadow:0 2px 8px #234b5a06}h2{font-size:21px;line-height:1.3;margin:0 0 12px}h3{font-size:16px;margin:17px 0 8px}p{margin:7px 0}small,.muted{color:var(--mut);font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.control label,.field>label{display:block;font-size:13px;font-weight:700;color:var(--mut);margin:0 0 5px}select,input,button{font:inherit;color:inherit}select,input[type=number],input[type=search]{font-size:16px;width:100%;min-width:0;border:1px solid #b8cbd1;background:#fff;border-radius:9px;padding:11px;min-height:46px}select{padding-right:8px}button{border:1px solid #b8cbd1;border-radius:9px;background:#fff;min-height:44px;padding:8px 13px;cursor:pointer;font-size:14px;font-weight:650}button:hover,button:focus-visible{border-color:var(--accent)}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button.active{background:var(--light);border-color:var(--accent);color:var(--accent)}.buttons{display:flex;flex-wrap:wrap;gap:7px}.presets button{flex:1;min-width:42px}.tag{display:inline-block;color:var(--accent);background:var(--light);border-radius:99px;padding:3px 9px;font-size:12px;font-weight:700}.nav{position:sticky;top:0;z-index:3;background:#f0f4f5ed;backdrop-filter:blur(12px);padding:8px 12px;border-bottom:1px solid var(--line)}.navin{display:flex;gap:6px;overflow:auto}.nav button{white-space:nowrap;flex:1;min-width:42px}.stagehead{display:flex;align-items:flex-start;gap:10px;justify-content:space-between}.stagehead h2{margin-bottom:4px}.stagehead button{flex-shrink:0}.answer{background:var(--light);border-left:3px solid var(--accent);padding:12px;border-radius:8px;margin:6px 0 10px;overflow-wrap:anywhere}.question{font-weight:700;margin-top:17px}.rows{margin:8px 0}.row{display:grid;grid-template-columns:minmax(85px, 37%) 1fr;border-bottom:1px solid var(--line);padding:9px 0;gap:9px;overflow-wrap:anywhere}.row:last-child{border-bottom:0}.row b{font-size:14px}.row span{font-size:15px}.status{border:1px solid #bfdcd2;background:#f0faf5;color:#175941;border-radius:10px;padding:10px;margin:10px 0}.bad{border-color:#edc0ae;background:#fff1e9;color:var(--warn)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.stat{background:#f4f7f8;border-radius:10px;padding:12px}.stat strong{display:block;font-size:23px;line-height:1.3}.stat small{display:block}.bar{height:9px;background:#e0e8e9;border-radius:9px;overflow:hidden}.bar i{display:block;background:var(--accent);height:100%}.field{margin-bottom:12px}.subpanel{border:1px solid var(--line);padding:12px;border-radius:12px;margin:12px 0}.searchresults{margin:9px 0 0}.searchresults button{width:100%;text-align:left;margin:4px 0;font-weight:500}.searchresults strong{display:block}.match{color:var(--accent)}.hidden,[hidden]{display:none!important}details{margin-top:10px}summary{font-weight:700;cursor:pointer;padding:9px 0}#toast{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:90%;background:#102c39;color:white;padding:12px 18px;border-radius:12px;z-index:9;box-shadow:0 3px 15px #0003}#copybox{width:100%;min-height:120px;font:16px/1.5 sans-serif}.scoregrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}.scoregrid .stat{padding:8px}.scoregrid strong{font-size:19px}ul{padding-left:21px;margin:6px 0}footer{font-size:13px;color:var(--mut);padding:9px}input[type=range]{width:100%;accent-color:var(--accent)}@media(max-width:500px){.grid{grid-template-columns:1fr}section,.panel{padding:14px}.row{grid-template-columns:minmax(82px,34%) 1fr}.stagehead h2{font-size:19px}.stagehead button{padding:7px 8px;font-size:12px}.nav button{flex:0 0 auto}.stat strong{font-size:20px}}@media print{header{color:#000;background:white;padding:10px}header p{color:#000}.nav,button,#searchPanel,#toast,.no-print{display:none!important}body{background:white}section,.panel{box-shadow:none;break-inside:auto;border:1px solid #aaa}main{max-width:none;padding:0}.answer{background:white;border-color:#888} .row{break-inside:avoid}}
+</style></head><body>
+<header><div><div class="eyebrow">ТССА · НАВЧАЛЬНИЙ ДОВІДНИК</div><h1>Гуртожиток як система</h1><p>6 етапів · 288 комбінацій · автономний розрахунок</p></div></header>
+<main>
+<div class="panel" id="config"><h2>Параметри варіанта</h2><p class="muted">Оберіть готовий варіант або змініть кожен параметр незалежно.</p><div class="buttons presets" id="presets"></div><div class="grid" style="margin-top:13px"><div class="control"><label for="role">Роль</label><select id="role"></select></div><div class="control"><label for="bud">Бюджет, тис. грн</label><input id="bud" type="number" min="0" max="100000" step="1" inputmode="decimal" list="budgets"><datalist id="budgets"></datalist></div><div class="control"><label for="uml">Тип UML</label><select id="uml"></select></div><div class="control"><label for="event">Кризова подія</label><select id="event"></select></div></div><div id="scenario" class="status"></div><details><summary>Контекст ролі та її інтереси</summary><div id="roleInfo"></div></details><div class="buttons no-print" style="margin-top:12px"><button class="primary" id="copyAll">Копіювати весь довідник</button><button id="reset">Скинути</button><button id="print">Друк / PDF</button></div></div>
+<div class="panel" id="searchPanel"><label for="search"><b>Пошук у довіднику</b></label><input type="search" id="search" placeholder="Наприклад: ордер, Парето, T3, include" autocomplete="off"><div id="results" class="searchresults" aria-live="polite"></div></div>
+</main>
+<div class="nav"><div class="navin" id="nav"></div></div>
+<main id="content"></main>
+<dialog id="copyDialog" style="width:min(92vw,600px);border:1px solid #b8cbd1;border-radius:12px;padding:16px"><h2>Копіювання вручну</h2><p>Виділіть текст і скопіюйте його.</p><textarea id="copybox" readonly></textarea><button id="closeDialog">Закрити</button></dialog><div id="toast" role="status" hidden></div>
+<script>
+const VARS = [{
+                    bud: 250,
+                    ev: 1,
+                    ro: 0,
+                    um: 0
+                }, {
+                    bud: 220,
+                    ev: 2,
+                    ro: 1,
+                    um: 1
+                }, {
+                    bud: 280,
+                    ev: 3,
+                    ro: 2,
+                    um: 2
+                }, {
+                    bud: 200,
+                    ev: 1,
+                    ro: 3,
+                    um: 3
+                }, {
+                    bud: 260,
+                    ev: 2,
+                    ro: 1,
+                    um: 3
+                }, {
+                    bud: 240,
+                    ev: 3,
+                    ro: 0,
+                    um: 1
+                }];
+                const ROLES = [{
+                    n: 'Комендант гуртожитку',
+                    pain: 'Щоранку під вашим кабінетом черга, паперові заяви губляться, а мешканці зриваються саме на вас.',
+                    want: 'Ви відповідаєте за порядок і не хочете втратити контроль над розподілом кімнат.',
+                    red: 2,
+                    letter: 'Якщо заяви йтимуть через онлайн-кабінет, я втрачу контроль над розподілом кімнат. Проти будь-якого рішення з онлайн-кабінетом.'
+                }, {
+                    n: 'Голова студради',
+                    pain: 'Мешканці приходять до вас зі скаргами на пральню й побут, а не на папери.',
+                    want: 'Студрада хоче реальних змін у побуті, а не лише «цифровізації».',
+                    red: 0,
+                    letter: 'Без другої пральні черги нікуди не подінуться, просто переїдуть у застосунок. Проти рішень без другої пральні.'
+                }, {
+                    n: 'Бухгалтерка університету',
+                    pain: 'Бюджет гуртожитку вже на межі, а кожна закупівля проходить тендер.',
+                    want: 'Дорогих рішень без джерела фінансування ви не підпишете.',
+                    red: 1,
+                    letter: 'Рішення, яке забирає 85% бюджету чи більше, я не підпишу без джерела фінансування. Проти таких дорогих рішень.'
+                }, {
+                    n: 'Першокурсниця, мешканка гуртожитку',
+                    pain: 'Ви тричі стояли в черзі з 8-ї ранку й досі без ордера на поселення.',
+                    want: 'Вам головне не стояти в черзі й мати де випрати речі.',
+                    red: null,
+                    letter: ''
+                }];
+                const REPLY = [null, null, null];
+                REPLY[0] = ['Розподіл кімнат лишається за вами як остаточне затвердження, а студрада тільки готує пропозиції. Запрошуємо вас до робочої групи.'];
+                REPLY[1] = ['Онлайн-поселення звільнить комендантові час для побутових питань. Пральню включаємо в план наступного етапу, а студрада бере участь у його підготовці.'];
+                REPLY[2] = ['Покажемо розрахунок окупності, розіб\'ємо закупівлю на два етапи й шукатимемо грант або спонсора на генератор.'];
+                const RGEN = ['Рішення вже ухвалено, обговорювати нема чого.', 'Ви праві, скасуємо рішення й повернемося до того, як було.'];
+                const AI2 = {
+                    t: 'AI-асистент адміністрації ФІОТ перевірив вашу діаграму',
+                    msg: '«Перенесіть картку „Положення про студентський гуртожиток“ у Механізми. Положення безпосередньо визначає, як відбувається поселення, отже, саме воно виконує цю функцію.»',
+                    o: ['Прийняти пораду: положення справді виконує функцію поселення', 'Відхилити: положення регламентує процес, але не виконує його, тому це Управління', 'Відхилити: положення надходить на обробку, тому це Вхід']
+                };
+                const AI4 = {
+                    t: 'AI-асистент адміністрації ФІОТ перевірив вашу діаграму діяльності',
+                    msg: '«Дії „Оплатити проживання“ і „Видати ордер і ключ“ незалежні одна від одної, тому їх краще показати паралельно через вузол розгалуження (fork). Так процес пришвидшиться.»',
+                    o: ['Прийняти пораду: дії незалежні, їх можна виконувати паралельно', 'Відхилити: ордер видається лише після підтвердження оплати, тож це послідовність, а не паралельні дії', 'Відхилити: на діаграмі діяльності не буває паралельних гілок']
+                };
+                const AI6 = {
+                    t: 'AI-асистент адміністрації ФІОТ проаналізував контур',
+                    msg: '«Контур Невдоволення →(+) Скарги →(+) Фінансування →(+) Якість побуту →(−) Невдоволення є підсилювальним (R). Невдоволення зростатиме без меж, тому потрібні радикальні заходи негайно.»',
+                    o: ['Прийняти висновок: контур підсилювальний, невдоволення зростатиме', 'Відхилити: у контурі один зв\'язок «−», тож він балансувальний (B) і веде систему до рівноваги', 'Відхилити: такого контуру не може бути, бо скарги не впливають на фінансування']
+                };
+                const BCARDS = ['Мешканці гуртожитку', 'Комендант', 'Студрада гуртожитку', 'Пральня', 'Система поселення', 'Пропускна система', 'Кімнатний фонд', 'Міська енергомережа', 'Ректорат університету', 'Абітурієнти та їхні батьки', 'Бухгалтерія університету', 'Міністерство освіти (нормативи)'];
+                const NAMES = ['Поселення', 'Гуртожиток №3', 'Поселити студентів у гуртожиток', 'Комендант поселяє студентів'];
+                const ICARDS = ['Заяви на поселення', 'Дані про вільні місця', 'Положення про студентський гуртожиток', 'Наказ ректора про поселення', 'Комендант', 'Онлайн-система поселення', 'Ордер на поселення', 'Список черги очікування', 'Перевірити документи', 'Розподілити кімнати'];
+                const IZONES = [['ctrl', 'Управління'], ['in', 'Вхід'], ['out', 'Вихід'], ['mech', 'Механізм'], ['no', 'Не стрілка']];
+                const UCARDS = ['комендант відкрив заяву', '[документи неповні]', '[є вільне місце]', '[вільних місць немає]', 'звільнилося місце', 'оплату підтверджено', 'студент закінчив навчання', 'створити кімнату'];
+                const TRANS = [['t1', 'Подана', 'На перевірці'], ['t2', 'На перевірці', 'Відхилена'], ['t3', 'На перевірці', 'Схвалена'], ['t4', 'На перевірці', 'У черзі'], ['t5', 'У черзі', 'Схвалена'], ['t6', 'Схвалена', 'Поселено']];
+                const NODES = ['Заселеність', 'Навантаження на пральню', 'Невдоволення мешканців', 'Скарги студради', 'Фінансування гуртожитку', 'Якість побуту'];
+                const CRIT = ['К1 Дешевизна', 'К2 Задоволеність мешканців', 'К3 Простота впровадження'];
+                const EVENTS = [null, {
+                    t: 'Відключення світла на два тижні',
+                    txt: 'На 10-му та 11-му тижнях гуртожиток буде без світла по 12 годин на добу. Пральня й пропускна система зупиняться.',
+                    r: ['Орендувати генератор для пральні й пропускної системи на час відключень', 'Призупинити онлайн-поселення до кінця семестру', 'Нічого не робити: балансувальний контур сам усе вирівняє']
+                }, {
+                    t: 'Бюджет скорочено на 30%',
+                    txt: 'З 10-го тижня фінансування гуртожитку скорочується на 30% до кінця року.',
+                    r: ['Перерозподілити кошти: відкласти дорогі закупівлі, посилити безкоштовні заходи зі студрадою', 'Удвічі підняти плату за проживання', 'Закрити пральню, щоб заощадити']
+                }, {
+                    t: 'Ще 60 мешканців',
+                    txt: 'На 10-му тижні місто просить терміново поселити 60 внутрішньо переміщених осіб. Відмовити університет не може.',
+                    r: ['Розширити графік пральні до цілодобового й запровадити онлайн-запис', 'Відмовити в поселенні', 'Нічого не змінювати']
+                }];
+                const SHORTR = ['Комендант', 'Голова студради', 'Бухгалтерка', 'Першокурсниця'];
+                const MCQ = [['Спрацьовує балансувальний контур: невдоволення → скарги → фінансування → якість побуту → менше невдоволення', 1], ['Спрацьовує підсилювальний контур, який розганяє систему', 0], ['Це емерджентність: властивість, якої немає в елементів', 0], ['Це випадкове коливання, стохастична поведінка системи', 0]];
+
+                /* ---------- модель семестру ---------- */
+                function sim(P, ev, resp) {
+                    P = P || {
+                        on: 99,
+                        eff: 0,
+                        cost: 0,
+                        res: 0
+                    };
+                    let D = 50
+                      , Q = .35;
+                    const Ds = [50, 50]
+                      , h = [50];
+                    for (let w = 1; w <= 16; w++) {
+                        let load = 1 - (w >= P.on ? P.eff * Math.min(1, (w - P.on + 1) / 2) : 0)
+                          , budget = .40
+                          , cost = P.cost
+                          , extra = 0;
+                        if (ev === 1 && (w === 10 || w === 11)) {
+                            let hit = P.res >= 1 ? .08 : P.res > 0 ? .3 : .45;
+                            if (resp === 0 && w === 11)
+                                hit *= .3;
+                            load += hit
+                        }
+                        if (ev === 2 && w >= 10) {
+                            budget -= .12;
+                            if (resp === 0)
+                                cost *= .6;
+                            if (resp === 1)
+                                extra = w === 10 ? 6 : 0;
+                            if (resp === 2)
+                                load += .3
+                        }
+                        if (ev === 3 && w >= 10) {
+                            let a = .28;
+                            if (resp === 0 && w >= 11)
+                                a = .12;
+                            if (resp === 1) {
+                                a = 0;
+                                extra = w <= 13 ? 4 : 0
+                            }
+                            load += a
+                        }
+                        const fund = budget - cost + .012 * Math.max(0, Ds[Ds.length - 2] - 45);
+                        Q = Math.min(1, Math.max(0, Q + .25 * (fund - .42) - .08 * (load - .8)));
+                        D = Math.min(100, Math.max(0, D + .35 * (30 + 45 * load - 40 * Q - D) + extra));
+                        Ds.push(D);
+                        h.push(+D.toFixed(1));
+                    }
+                    return h;
+                }
+
+                const PROBS = ['черга на поселення', 'оплата лише в касі до 15:00', 'перевантажена пральня', 'пропускна система без світла'];
+                const MB = [{
+                    n: 'Подання заяв',
+                    o: [{
+                        t: 'Паперова черга',
+                        c: 0
+                    }, {
+                        t: 'Електронна черга',
+                        c: 40,
+                        p: 0,
+                        on: 3,
+                        eff: .06,
+                        cx: 1,
+                        sat: 1
+                    }, {
+                        t: 'Онлайн-кабінет',
+                        c: 90,
+                        p: 0,
+                        on: 6,
+                        eff: .10,
+                        cx: 3,
+                        sat: 2,
+                        cab: 1
+                    }]
+                }, {
+                    n: 'Оплата',
+                    o: [{
+                        t: 'Каса бухгалтерії',
+                        c: 0
+                    }, {
+                        t: 'Термінал у холі',
+                        c: 60,
+                        p: 1,
+                        on: 2,
+                        eff: .04,
+                        cx: 1,
+                        sat: 1
+                    }, {
+                        t: 'Оплата в застосунку',
+                        c: 50,
+                        p: 1,
+                        on: 5,
+                        eff: .06,
+                        cx: 2,
+                        sat: 2,
+                        app: 1
+                    }]
+                }, {
+                    n: 'Пральня',
+                    o: [{
+                        t: 'Як є',
+                        c: 0
+                    }, {
+                        t: 'Онлайн-запис',
+                        c: 30,
+                        p: 2,
+                        on: 2,
+                        eff: .08,
+                        cx: 1,
+                        sat: 1
+                    }, {
+                        t: 'Друга пральня',
+                        c: 150,
+                        p: 2,
+                        on: 5,
+                        eff: .16,
+                        cx: 2,
+                        sat: 3,
+                        lau: 1
+                    }]
+                }, {
+                    n: 'Резервне живлення',
+                    o: [{
+                        t: 'Немає',
+                        c: 0
+                    }, {
+                        t: 'Павербанк-станція',
+                        c: 40,
+                        p: 3,
+                        on: 2,
+                        eff: .01,
+                        cx: 1,
+                        sat: 1,
+                        res: .5
+                    }, {
+                        t: 'Генератор',
+                        c: 120,
+                        p: 3,
+                        on: 3,
+                        eff: .03,
+                        cx: 2,
+                        sat: 2,
+                        res: 1
+                    }]
+                }];
+                const PA = {
+                    on: 6,
+                    eff: .28,
+                    cost: .06,
+                    res: 0
+                }
+                  , PB = {
+                    on: 4,
+                    eff: .34,
+                    cost: .12,
+                    res: 1
+                };
+                const READY = [['A', 'Онлайн-поселення та оплата в застосунку', [5, 8, 4], 140, {
+                    cab: 1,
+                    lau: 0
+                }], ['B', 'Генератор і друга пральня з онлайн-записом', [3, 9, 6], 300, {
+                    cab: 0,
+                    lau: 1
+                }]];
+                const clampI = (x, a, b) => Math.max(a, Math.min(b, Math.round(x)));
+                function own(mb) {
+                    const sel = mb.map( (i, r) => i === null || i === undefined ? null : MB[r].o[i]);
+                    const ch = sel.filter(Boolean);
+                    const cost = ch.reduce( (a, o) => a + o.c, 0)
+                      , cover = PROBS.map( (_, p) => ch.some(o => o.p === p))
+                      , done = sel.every(Boolean);
+                    const cab = ch.some(o => o.cab)
+                      , app = ch.some(o => o.app)
+                      , lau = ch.some(o => o.lau)
+                      , compat = !(app && !cab);
+                    const act = ch.filter(o => o.c > 0);
+                    const sc = [clampI(10 - cost / 30, 1, 10), clampI(2 + act.reduce( (a, o) => a + o.sat, 0), 1, 10), clampI(10 - act.reduce( (a, o) => a + o.cx, 0), 1, 10)];
+                    const P = {
+                        on: act.length ? Math.min(...act.map(o => o.on)) : 99,
+                        eff: Math.min(.4, act.reduce( (a, o) => a + o.eff, 0)),
+                        cost: cost / 2000,
+                        res: Math.max(0, ...act.map(o => o.res || 0))
+                    };
+                    return {
+                        cost,
+                        cover,
+                        done,
+                        compat,
+                        cab,
+                        lau,
+                        sc,
+                        P,
+                        names: sel.map(o => o ? o.t : '—')
+                    }
+                }
+                const PAIRS = [[0, 1], [0, 2], [1, 2]];
+                const saaty = v => v < 0 ? 1 - v : 1 / (1 + v);
+                function ahp(sl) {
+                    const M = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+                    PAIRS.forEach( ([i,j], p) => {
+                        const x = saaty(sl[p]);
+                        M[i][j] = x;
+                        M[j][i] = 1 / x
+                    }
+                    );
+                    const gm = M.map(r => Math.cbrt(r[0] * r[1] * r[2]))
+                      , sg = gm.reduce( (a, b) => a + b)
+                      , w = gm.map(g => g / sg);
+                    const Aw = M.map(r => r.reduce( (a, x, j) => a + x * w[j], 0))
+                      , lam = Aw.reduce( (a, x, i) => a + x / w[i], 0) / 3
+                      , CI = (lam - 3) / 2
+                      , CR = CI / 0.58;
+                    return {
+                        M,
+                        w,
+                        lam,
+                        CI,
+                        CR
+                    }
+                }
+                const sumsW = (w, M) => M.map(r => r.reduce( (a, x, j) => a + x * w[j], 0));
+                const argmax = a => a.indexOf(Math.max(...a));
+                const winAt = (t, w, M) => {
+                    const r = w[1] + w[2] || 1;
+                    return argmax(sumsW([t, (1 - t) * w[1] / r, (1 - t) * w[2] / r], M))
+                }
+                ;
+                function threshold(w, M) {
+                    const cur = winAt(w[0], w, M);
+                    let best = null;
+                    for (let i = 0; i <= 1000; i++) {
+                        const t = i / 1000;
+                        if (winAt(t, w, M) !== cur) {
+                            if (best === null || Math.abs(t - w[0]) < Math.abs(best - w[0]))
+                                best = t
+                        }
+                    }
+                    return best === null ? null : +best.toFixed(3)
+                }
+                const domSetM = M => M.map( (a, i) => M.some( (b, j) => j !== i && b.every( (x, c) => x >= a[c]) && b.some( (x, c) => x > a[c])));
+                
+const UML=['Діаграма станів','Діаграма послідовності','Діаграма прецедентів','Діаграма класів'];
+const stages=['Межі системи та середовище','Функціональна модель IDEF0','UML за варіантом','Діаграма діяльності','Конструктор рішення та AHP','Зворотний зв’язок, учасники та ризик'];
+const points=[5,6,7,8,10,14], mins=[3,4,4,6,6,7], alt=['Власне рішення','A','B'], crit=['Дешевизна','Задоволеність','Простота впровадження'];
+const $=id=>document.getElementById(id); const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const fmt=(n,d=3)=>Math.abs(n)<1e-12?(0).toFixed(d):n.toFixed(d);
+const rows=a=>'<div class="rows">'+a.map(([k,v])=>'<div class="row"><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>';
+const q=(n,t,a,ex='')=>'<div class="question">'+n+'. '+esc(t)+'</div><div class="answer">'+esc(a)+'</div>'+(ex?'<p class="muted">'+esc(ex)+'</p>':'');
+const section=(i,body)=>'<section id="s'+i+'"><div class="stagehead"><div><span class="tag">Етап '+i+' · '+points[i-1]+' балів · '+mins[i-1]+' хв</span><h2>'+stages[i-1]+'</h2></div><button class="copyStage no-print" data-stage="'+i+'">Копіювати</button></div><div class="stagebody">'+body+'</div></section>';
+const uBody=[
+ '<h3>1. Переходи T1–T6</h3>'+rows(TRANS.map((t,i)=>[t[0].toUpperCase()+' · '+t[1]+' → '+t[2],UCARDS[i]]))+'<p class="muted">Зайві: студент закінчив навчання; створити кімнату.</p>',
+ '<h3>1. Повідомлення M1–M6</h3>'+rows([['M1 · Студент → Застосунок','Подати заяву'],['M2 · Застосунок → Сервер поселення','Перевірити вільні місця'],['M3 · Сервер → Застосунок','Місце знайдено'],['M4 · Застосунок → Бухгалтерія','Створити рахунок'],['M5 · Бухгалтерія → Сервер','Оплату підтверджено'],['M6 · Сервер → Студент','Надіслати ордер']])+'<p class="muted">Зайві: видалити кімнату; обрати старосту.</p>',
+ '<h3>1. Розподіл прецедентів між акторами</h3>'+rows([['Студент','Подати заяву на поселення; оплатити проживання'],['Комендант','Розглянути заяву; видати ордер'],['Бухгалтерія','Підтвердити оплату']])+'<p class="muted">Зайві: побудувати новий корпус; скласти розклад пар.</p>'+q(2,'Обов’язкове завантаження скану паспорта','include','Обов’язкова частина базового прецеденту.')+q(3,'Оплата зі знижкою лише за умови','extend','Умовне розширення.'),
+ q(1,'Кратність: Гуртожиток — Кімната','1 — 1..*')+q(2,'Кімнати не існують без гуртожитку','Композиція')+q(3,'Кратність: Кімната — Студент (до 4)','1 — 0..4')+q(4,'Кратність: Студент — Оплата','1 — 0..*')+q(5,'Атрибут «сума»','Оплата')+q(6,'Пільговик є студентом зі знижкою','Наслідування')+q(7,'Операція підтвердити()','Оплата')
+];
+const s1='<h3>1. Що належить до системи, а що — до середовища?</h3>'+rows([['Система',BCARDS.slice(0,7).join('; ')],['Середовище',BCARDS.slice(7).join('; ')]])+'<p class="muted">Внутрішні елементи беруть участь у роботі гуртожитку; зовнішні установи та чинники — його середовище.</p>';
+const s2=q(1,'Правильна назва функціонального блока A0',NAMES[2],'Назва IDEF0 — дієслово з об’єктом.')+'<h3>2. Розподіл карток за стрілками IDEF0</h3>'+rows(['Вхід','Управління','Механізм','Вихід','Не стрілка'].map((t,i)=>[t,ICARDS.slice(i*2,i*2+2).join('; ')]))+q(3,'Перевірка поради AI: положення — механізм?',AI2.o[1]);
+const acts=['Подати заяву','Перевірити документи','Дозавантажити документи','Закріпити місце в кімнаті','Виставити рахунок','Оплатити проживання','Підтвердити оплату','Видати ордер і ключ'];
+const s4='<h3>1. Розставте дії A1–A8</h3>'+rows(acts.map((a,i)=>['A'+(i+1),a]))+'<p class="muted">Зайві: скласти розклад пар; відрахувати студента.</p>'+q(2,'Перевірка поради AI: оплата й видача ордера паралельно?',AI4.o[1]);
+const eventNodes=['','Якість побуту','Фінансування гуртожитку','Заселеність'];
+let mb=[1,1,1,1],sl=[-3,1,7],op=null;
+function calculate(budget,choices,weights){const o=own(choices),r=ahp(weights),M=[o.sc,READY[0][2],READY[1][2]],scores=sumsW(r.w,M),best=argmax(scores),th=threshold(r.w,M),dom=domSetM(M),p=[o.P,PA,PB][best],curve=sim(p,0),pk=curve.indexOf(Math.max(...curve));const opponents=best===1?[0,1]:best===2?[2]:[...(o.cost>=.85*budget?[2]:[]),...(!o.lau?[1]:[]),...(o.cab?[0]:[])];return {o,r,M,scores,best,th,dom,curve,pk,opponents,valid:Number.isFinite(budget)&&budget>=0&&o.cost<=budget&&o.cover.every(Boolean)&&o.compat&&r.CR<=.1&&weights.some(v=>v!==0)}}
+function options(el,items){el.innerHTML=items.map(([v,t])=>'<option value="'+v+'">'+esc(t)+'</option>').join('')}
+options($('role'),ROLES.map((r,i)=>[i,r.n])); options($('uml'),UML.map((r,i)=>[i,r]));options($('event'),EVENTS.slice(1).map((r,i)=>[i+1,r.t]));
+$('budgets').innerHTML=VARS.map(v=>'<option value="'+v.bud+'"></option>').join('');
+$('presets').innerHTML=VARS.map((v,i)=>'<button data-preset="'+i+'">В'+(i+1)+'</button>').join('');
+$('nav').innerHTML='<button data-go="config">Параметри</button>'+stages.map((s,i)=>'<button data-go="s'+(i+1)+'">'+(i+1)+' · '+['Межі','IDEF0','UML','Діяльність','AHP','Ризик'][i]+'</button>').join('');
+function preset(i){const v=VARS[i];$('role').value=v.ro;$('bud').value=v.bud;$('uml').value=v.um;$('event').value=v.ev;mb=[1,1,1,1];sl=[-3,1,7];op=null;render()}
+function get(){return {role:+$('role').value,budget:$('bud').value===''?NaN:+$('bud').value,uml:+$('uml').value,event:+$('event').value}}
+function render(){
+ const {role,budget,uml,event}=get(), c=calculate(budget,mb,sl),{o,r,M,scores,best,th,dom,pk,opponents}=c;
+ const variant=VARS.findIndex(v=>v.ro===role&&v.bud===budget&&v.um===uml&&v.ev===event);
+ document.querySelectorAll('[data-preset]').forEach((b,i)=>b.classList.toggle('active',i===variant));
+ $('scenario').textContent=(variant<0?'Комбінований варіант':'Варіант '+(variant+1))+' · '+(Number.isFinite(budget)?budget:'—')+' тис. грн · '+UML[uml]+' · '+EVENTS[event].t;
+ $('roleInfo').textContent=ROLES[role].pain+' '+ROLES[role].want;
+ if(!opponents.includes(op))op=opponents.includes(1)?1:(opponents[0]??4);
+ const selected=op;
+ const status=[o.cover.every(Boolean)?'Усі 4 проблеми покриті':'Покрито '+o.cover.filter(Boolean).length+'/4 проблем',o.compat?'Сумісні компоненти':'Оплата в застосунку потребує онлайн-кабінету',o.cost<=budget?'У межах бюджету':'Не вкладається в бюджет',r.CR<=.1&&sl.some(v=>v!==0)?'AHP узгоджено':'AHP: потрібні не однакові порівняння та CR ≤ 0,1'];
+ const money=Number.isFinite(budget)?budget-o.cost:NaN;
+ let body5='<h3>1. Конструктор рішення</h3><button id="defaults" class="no-print">Відновити комбінацію 170 тис.</button>'+MB.map((row,i)=>'<div class="field"><label for="mb'+i+'">'+row.n+'</label><select data-mb="'+i+'" id="mb'+i+'">'+row.o.map((x,j)=>'<option value="'+j+'" '+(mb[i]===j?'selected':'')+'>'+esc(x.t)+' — '+x.c+' тис.</option>').join('')+'</select></div>').join('')+
+ '<div class="stats"><div class="stat"><small>Вартість, тис. грн</small><strong>'+o.cost+'</strong></div><div class="stat"><small>Залишок, тис. грн</small><strong>'+(Number.isFinite(money)?money:'—')+'</strong></div></div><div class="bar"><i style="width:'+Math.max(0,Math.min(100,budget>0?o.cost/budget*100:0))+'%;background:'+(o.cost>budget?'#b74b2c':'var(--accent)')+'"></i></div><div class="status '+(c.valid?'':'bad')+'">'+status.map(esc).join('<br>')+'</div>'+
+ '<h3>2. Метод аналізу ієрархій (AHP)</h3><p class="muted">Мінус на шкалі означає перевагу лівого критерію, плюс — правого; 0 = однаково.</p>'+PAIRS.map(([i,j],k)=>'<div class="field"><label for="sl'+k+'">'+crit[i]+' / '+crit[j]+'</label><select data-sl="'+k+'" id="sl'+k+'">'+Array.from({length:17},(_,n)=>n-8).map(v=>'<option value="'+v+'" '+(sl[k]===v?'selected':'')+'>'+esc(v===0?'Однаково (1)':(v<0?crit[i]:crit[j])+' важливіша: '+(Math.abs(v)+1))+'</option>').join('')+'</select></div>').join('')+
+ rows(crit.map((x,i)=>[x,fmt(r.w[i])]))+'<div class="answer">CR = '+fmt(r.CR)+' · '+(r.CR<=.1?'узгоджено':'не узгоджено')+'</div>'+
+ '<details><summary>Матриці та розрахунок</summary>'+rows(M.map((a,i)=>[alt[i],a.join(' / ')]))+rows(r.M.map((a,i)=>[crit[i],a.map(v=>fmt(v)).join(' / ')]))+'<p class="muted">Ваги — нормовані геометричні середні рядків; CR = (λmax − 3) / 2 / 0,58. λmax = '+fmt(r.lam)+'.</p></details>'+
+ q(3,'Поріг ваги «Дешевизни»',th===null?'Переможець не змінюється':fmt(th),'При зміні ваги інші дві пропорційно перераховуються.')+
+ q(4,'Доміновані за Парето',dom.some(Boolean)?alt.filter((_,i)=>dom[i]).join(', '):'Жодна')+
+ q(5,'Що впроваджуємо?',alt[best])+rows(scores.map((s,i)=>[alt[i],fmt(s,2)]))+'<p class="muted">A: онлайн-поселення та оплата в застосунку (140 тис.). B: генератор і друга пральня з онлайн-записом (300 тис.). Порівняння за AHP не відфільтровує готові альтернативи за бюджетом.</p>'+(best!==0&&READY[best-1][3]>budget?'<div class="status bad">Переможець AHP перевищує бюджет. Перегляньте власну комбінацію або ваги.</div>':'');
+ let body6=q(1,'Чому невдоволення після піку зменшується?',MCQ[0][0])+q(2,'На якому тижні невдоволення досягає піку з обраним рішенням?',pk+'-й тиждень · '+fmt(c.curve[pk],1),'Розраховано для переможця AHP без кризової події.')+q(3,'Перевірка висновку AI про контур',AI6.o[1])+
+ '<h3>4. Хто заперечуватиме?</h3><div class="field"><label for="op">Оберіть одного коректного опонента</label><select id="op">'+(opponents.length?opponents:[4]).map(i=>'<option value="'+i+'" '+(selected===i?'selected':'')+'>'+esc(i===4?'Ніхто':ROLES[i].n)+'</option>').join('')+'</select></div><div class="answer">'+esc(selected===4?'Ніхто':ROLES[selected].n)+'</div><p class="muted">'+(opponents.length>1?'Також коректно: '+opponents.filter(i=>i!==selected).map(i=>ROLES[i].n).join(', ')+'. Обирайте лише одного.':'')+'</p>'+
+ q(5,'Що відповісти цьому учаснику?',selected===4?'Нікому не відповідаю':REPLY[selected][0])+
+ q(6,EVENTS[event].txt+' Який елемент система зачіпає першим?',eventNodes[event])+
+ q(7,'Що робимо з подією?',EVENTS[event].r[0])+
+ '<div class="subpanel no-print"><h3>Самоперевірка залежних відповідей</h3><div class="field"><label for="testTh">Поріг дешевизни (або «немає»)</label><input id="testTh" type="text" inputmode="text" style="width:100%;padding:10px;border:1px solid #b8cbd1;border-radius:8px"></div><div class="field"><label for="testPk">Тиждень піку</label><input type="number" id="testPk" min="0" max="16" inputmode="numeric"></div><div class="field"><label for="testBest">Переможець AHP</label><select id="testBest"><option value="">Оберіть</option>'+alt.map((a,i)=>'<option value="'+i+'">'+a+'</option>').join('')+'</select></div><button id="checkDeps" class="primary">Перевірити</button><div id="checkResult" aria-live="polite"></div></div>';
+ $('content').innerHTML=section(1,s1)+section(2,s2)+section(3,'<div class="answer">'+UML[uml]+'</div>'+uBody[uml]+'<details><summary>Усі інші типи UML</summary>'+UML.map((u,i)=>i===uml?'':'<details><summary>'+u+'</summary>'+uBody[i]+'</details>').join('')+'</details>')+section(4,s4)+section(5,body5)+section(6,body6)+'<footer>Джерела: шість наданих PDF (В1–В6) та початковий файл завдання. 288 комбінацій = 4 ролі × 6 бюджетів × 4 UML × 3 події. Інші бюджети також можна вводити вручну. Це навчальна модель, не екзаменаційна система. Нові умови, ціни або правила викладача можуть потребувати окремої перевірки. Дані залишаються на пристрої; мережеві запити відсутні.</footer>';
+ try{localStorage.setItem('tssa-guide-v1',JSON.stringify({role,budget,uml,event,mb,sl,op}))}catch(e){}
+ search();
+}
+function search(){const term=$('search').value.trim().toLowerCase(),out=$('results');if(!term){out.innerHTML='';return} const found=[];const temp=document.createElement('div');for(let i=1;i<=6;i++){const block=$('s'+i);if(block.textContent.toLowerCase().includes(term))found.push({title:'Етап '+i+' · '+stages[i-1],target:'s'+i,desc:'Поточний розділ або його додаткові матеріали'})}UML.forEach((u,i)=>{temp.innerHTML=uBody[i];if((u+' '+temp.textContent).toLowerCase().includes(term))found.push({title:u,target:'s3',uml:i,desc:'Відкрити цей тип UML'})}); EVENTS.slice(1).forEach((e,i)=>{if((e.t+' '+e.txt+' '+e.r[0]+' '+eventNodes[i+1]).toLowerCase().includes(term))found.push({title:e.t,target:'s6',event:i+1,desc:'Обрати цю кризову подію'})});out.innerHTML=found.length?found.map(f=>'<button data-go="'+f.target+'" '+(f.uml!==undefined?'data-uml="'+f.uml+'"':'')+' '+(f.event!==undefined?'data-event="'+f.event+'"':'')+'><strong>'+esc(f.title)+'</strong><small>'+esc(f.desc)+'</small></button>').join(''):'<p class="muted">Нічого не знайдено. Спробуйте інше слово.</p>'}
+function plain(n){const el=$('s'+n).cloneNode(true);el.querySelectorAll('button,details').forEach(x=>x.remove());el.querySelectorAll('select').forEach(x=>x.replaceWith(document.createTextNode(x.options[x.selectedIndex]?.text||'')));el.querySelectorAll('.no-print').forEach(x=>x.remove());const wrap=document.createElement('div');wrap.style.cssText='position:fixed;left:-10000px;top:0;width:700px;';wrap.append(el);document.body.append(wrap);const txt=wrap.innerText;wrap.remove();return txt}
+let toastId;function toast(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(toastId);toastId=setTimeout(()=>$('toast').hidden=true,2200)}
+async function copy(t){try{if(navigator.clipboard){await navigator.clipboard.writeText(t);toast('Скопійовано');return}}catch(e){}const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.left='-9999px';document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();if(ok){toast('Скопійовано');return}$('copybox').value=t;if($('copyDialog').showModal)$('copyDialog').showModal();else{$('copyDialog').setAttribute('open','')}$('copybox').focus();$('copybox').select()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.preset!==undefined)preset(+b.dataset.preset);if(b.dataset.go){if(b.dataset.uml!==undefined){$('uml').value=b.dataset.uml;render()}if(b.dataset.event!==undefined){$('event').value=b.dataset.event;render()}$(b.dataset.go).scrollIntoView({behavior:'smooth'});if(b.dataset.go==='s3'&&$('search').value)$('s3').querySelectorAll('details').forEach(d=>d.open=true)}if(b.dataset.stage)copy(plain(+b.dataset.stage));if(b.id==='copyAll')copy($('scenario').textContent+'\n\n'+stages.map((_,i)=>plain(i+1)).join('\n\n'));if(b.id==='reset')preset(0);if(b.id==='defaults'){mb=[1,1,1,1];sl=[-3,1,7];render()}if(b.id==='checkDeps'){const cfg=get(),v=calculate(cfg.budget,mb,sl),raw=$('testTh').value.trim().toLowerCase(),guess=Number(raw.replace(',','.')),week=Number($('testPk').value),ok=[v.th===null?['немає','не змінюється','нет','no'].includes(raw):raw!==''&&Number.isFinite(guess)&&Math.abs(guess-v.th)<=.03,$('testPk').value!==''&&Number.isInteger(week)&&Math.abs(week-v.pk)<=1,$('testBest').value!==''&&+$('testBest').value===v.best];$('checkResult').innerHTML='<div class="status '+(ok.every(Boolean)?'':'bad')+'">'+['Поріг','Тиждень','Переможець'].map((k,i)=>k+': '+(ok[i]?'правильно':'потрібно перевірити')).join('<br>')+'</div>'}if(b.id==='print')print();if(b.id==='closeDialog'){$('copyDialog').close?.();$('copyDialog').removeAttribute('open')}});
+document.addEventListener('change',e=>{const t=e.target;if(['role','bud','uml','event'].includes(t.id)){render();return}if(t.dataset.mb!==undefined){mb[+t.dataset.mb]=+t.value;render()}if(t.dataset.sl!==undefined){sl[+t.dataset.sl]=+t.value;render()}if(t.id==='op'){op=+t.value;render()}});
+$('search').addEventListener('input',search);
+let saved=null;try{saved=JSON.parse(localStorage.getItem('tssa-guide-v1'))}catch(e){}if(saved&&[0,1,2,3].includes(saved.role)&&[0,1,2,3].includes(saved.uml)&&[1,2,3].includes(saved.event)&&Number.isFinite(saved.budget)&&saved.budget>=0&&Array.isArray(saved.mb)&&saved.mb.length===4&&saved.mb.every(v=>[0,1,2].includes(v))&&Array.isArray(saved.sl)&&saved.sl.length===3&&saved.sl.every(v=>Number.isInteger(v)&&Math.abs(v)<=8)){$('role').value=saved.role;$('bud').value=saved.budget;$('uml').value=saved.uml;$('event').value=saved.event;mb=saved.mb;sl=saved.sl;op=saved.op;render()}else preset(0);
+</script></body></html>
